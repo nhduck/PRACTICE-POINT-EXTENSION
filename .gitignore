@@ -1,0 +1,12 @@
+# File hồ sơ xuất ra có thông tin cá nhân
+ho-so-*.json
+*.zip
+*.crx
+*.pem
+*.xpi
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+graphify-out/
